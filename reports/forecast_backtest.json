@@ -14,12 +14,12 @@
     "direction_right_on_big_moves": 0.293
   },
   "model": {
-    "median_abs_pct_error": 0.0335,
-    "mean_abs_pct_error": 0.1009,
-    "within_10_pct": 0.6955,
-    "direction_right_on_big_moves": 0.5599
+    "median_abs_pct_error": 0.0332,
+    "mean_abs_pct_error": 0.1011,
+    "within_10_pct": 0.6933,
+    "direction_right_on_big_moves": 0.5469
   },
   "big_moves_over_10_pct": 1611,
-  "model_error_p10": -0.1569,
-  "model_error_p90": 0.1678
+  "model_error_p10": -0.1591,
+  "model_error_p90": 0.1693
 }
